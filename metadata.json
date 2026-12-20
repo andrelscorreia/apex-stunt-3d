@@ -1,0 +1,6 @@
+{
+  "name": "Vértice Jogos — Apex Stunt 3D",
+  "description": "Painel de jogos com Apex Stunt 3D: acrobacias de moto em 3D com física realista de empinada e giros no ar, garagem de personalização, controle pelo celular via QR code e modo preview para Google Sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
