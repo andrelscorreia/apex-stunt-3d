@@ -13,9 +13,32 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-Cusf8GWP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DwB9N8Ej.css">
   </head>
-  <body class="bg-[#0B0E14] text-[#F4F6FA] antialiased selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body style="background-color:#0B0E14;color:#F4F6FA;margin:0" class="bg-[#0B0E14] text-[#F4F6FA] antialiased selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden">
+    <div id="root">
+      <div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#0B0E14;color:#F4F6FA;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:24px;">
+        <div style="font-size:24px;font-weight:700;letter-spacing:-0.02em;">Apex Stunt 3D</div>
+        <div id="boot-msg" style="font-size:13px;color:#94A3B8;max-width:420px;">Carregando motor 3D...</div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var msg = function () { return document.getElementById('boot-msg'); };
+        if (location.protocol === 'file:') {
+          var el = msg();
+          if (el) el.textContent = 'Este jogo não abre direto com duplo clique no arquivo (file://). Suba os arquivos no GitHub Pages ou abra por um link https://.';
+        }
+        window.addEventListener('error', function (ev) {
+          var el = msg();
+          if (el && ev && ev.message) el.textContent = 'Erro ao carregar: ' + ev.message;
+        });
+        window.addEventListener('unhandledrejection', function (ev) {
+          var el = msg();
+          if (el && ev && ev.reason) el.textContent = 'Erro ao iniciar: ' + (ev.reason.message || String(ev.reason));
+        });
+      })();
+    </script>
   </body>
 </html>
